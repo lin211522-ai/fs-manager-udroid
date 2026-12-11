@@ -9,7 +9,7 @@ if [[ "$TERMUX_VERSION" == "googleplay"* ]]; then
   DIE "The Play Store version is unsupported.\nPlease reinstall Termux from F-Droid: https://f-droid.org/packages/com.termux/"
 fi
 
-apt install -y jq wget proot pv pulseaudio libandroid-shmem-static which
+apt install -y jq wget pv pulseaudio libandroid-shmem-static which
 [[ ! -d udroid/src ]] && {
     echo "udroid/src not found"
     exit 1
